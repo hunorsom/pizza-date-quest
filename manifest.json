@@ -1,0 +1,22 @@
+{
+ "name": "Pizza Date Quest",
+ "short_name": "Pizza Quest",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "display_override": [
+  "fullscreen",
+  "standalone"
+ ],
+ "orientation": "portrait",
+ "background_color": "#0b0e2a",
+ "theme_color": "#0b0e2a",
+ "icons": [
+  {
+   "src": "icon.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
